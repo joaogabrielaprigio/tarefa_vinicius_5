@@ -1,0 +1,28 @@
+1)
+O HeapSort possui complexidade O(n log n) garantida porque a construção do heap custa O(n) e cada uma das n remoções da raiz custa O(log n), totalizando O(n log n). Como a estrutura é uma árvore binária completa, a altura é sempre log n, garantindo previsibilidade no tempo de execução.
+
+Já o ShellSort não possui complexidade previsível porque depende da sequência de gaps utilizada. Dependendo dessa escolha, pode variar entre O(n log n) e O(n²), não havendo um comportamento garantido em todos os casos.
+
+2)
+
+a) Max-Heap correspondente ao vetor [30, 12, 45, 6, 18, 3]:
+
+[45, 18, 30, 6, 12, 3]
+
+b) Após a primeira extração da raiz:
+
+[30, 18, 3, 6, 12, 45]
+
+3)
+
+Resposta correta:
+
+A) Apenas II e IV
+
+4)
+
+O algoritmo mais indicado é o HeapSort, pois possui complexidade O(n log n) garantida em todos os casos. Em sistemas que processam milhões de registros, é fundamental ter previsibilidade de desempenho e evitar riscos de degradação para O(n²), o que pode ocorrer no ShellSort dependendo da sequência de gaps.
+
+5)
+
+A estrutura Heap é utilizada como fila de prioridade em algoritmos de grafos. Um exemplo é o Dijkstra's algorithm, que utiliza uma fila de prioridade para selecionar o vértice com menor distância a cada passo, reduzindo a complexidade para O((V + E) log V).
